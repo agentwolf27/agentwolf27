@@ -44,7 +44,7 @@
 <td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/learnguard-ai">LearnGuard AI</a></h3><p>Classroom AI governance: a governed assistant for students and visibility for teachers, integrated with Canvas through LTI 1.3.</p><p><sub>TypeScript · full-stack · LLMs</sub></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/Fake-News-Detector">Fake News Detector</a></h3><p>An NLP classifier that labels articles and posts as likely real or fake, served through a Flask API.</p><p><sub>Python · scikit-learn · Flask</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/pulse">Pulse</a></h3><p>A local progress dashboard for Claude Code sessions, with a statusline, macOS menu bar, task progress and signals when a session needs attention.</p><p><sub>JavaScript · Node · macOS tooling</sub></p></td>
 <td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/vishprompt">VishPrompt</a></h3><p>A macOS dictation pipeline: speech to structured prompts, routed to coding agents.</p><p><sub>Swift · macOS · AI tooling</sub></p></td>
 </tr>
 </table>
