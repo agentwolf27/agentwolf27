@@ -1,24 +1,74 @@
-# 💫 About Me:
-🎯 I'm currently working on<br>A full-stack employee dashboard for Danieli Corus, integrating secure login, role-based access, and analytics—built using Node.js, Express, MySQL, and EJS for dynamic rendering.<br><br>🤝 I'm looking to collaborate on<br>Projects related to full-stack web development, cybersecurity tools, or machine learning applications.<br><br>📱 I'm looking for help with<br>Mobile app development and navigating the early stages of launching a startup.<br><br>🌱 I'm currently learning<br>Cybersecurity fundamentals and Human-Computer Interaction (HCI) to deepen my understanding of secure, user-friendly design.<br><br>💬 Ask me about<br>Front-end, Back-end development, database design, authentication systems, and deploying full-stack applications.<br><br>🎉 Fun fact<br>I love solving real-world problems with code—and I believe clean UI is just as important as clean logic!
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<h1>Vishrut Malhotra</h1>
+<h2>AI/ML · Data engineering · Full-stack</h2>
+<p>I build data pipelines that keep their provenance, ML evaluations that check themselves for leakage, and full-stack AI tools people actually use. CS at San Francisco State. Black Hat USA 2025 Scholar.</p>
+<p><a href="https://vishrutmalhotra.com">vishrutmalhotra.com</a> · <a href="https://linkedin.com/in/vishrutmalhotra">LinkedIn</a> · <a href="mailto:vishrutmalhotra4@gmail.com">Email</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/68435544?u=3ff601c3300995f3aef58d2364366e567ffe2aac&amp;v=4" width="180" alt="Vishrut Malhotra" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vishrutmalhotra) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vishrutmalhotra4@gmail.com) 
+<h2>What I work on</h2>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![SvelteKit](https://img.shields.io/badge/sveltekit-%23ff3e00.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Stylus](https://img.shields.io/badge/stylus-%23ff6347.svg?style=for-the-badge&logo=stylus&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=agentwolf27&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=agentwolf27&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=agentwolf27&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Data engineering</h3><p>Lakehouse pipelines on Databricks: bronze, silver, gold, with every row traced to the file it came from and a missing value kept as null, never zero.</p></td>
+<td width="33%" valign="top"><h3>AI / ML</h3><p>Model evaluation that holds up: grouped splits, leakage checks and calibrated coverage, plus NLP classifiers served behind an API.</p></td>
+<td width="33%" valign="top"><h3>Full-stack AI</h3><p>Shipped tools around LLMs: a governed classroom assistant, a job-search pipeline, a dictation app that routes speech to coding agents.</p></td>
+</tr>
+</table>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=agentwolf27&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<h2>Selected work</h2>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&repos=agentwolf27%2Ffactor-ledger-public%2Cagentwolf27%2Fesp-lab%2Cagentwolf27%2Fjob-hunt-engine%2Cagentwolf27%2Flearnguard-ai&v=recruiter-projects-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&repos=agentwolf27%2Ffactor-ledger-public%2Cagentwolf27%2Fesp-lab%2Cagentwolf27%2Fjob-hunt-engine%2Cagentwolf27%2Flearnguard-ai&v=recruiter-projects-2&mode=dark" width="100%" alt="Selected projects" />
+</picture>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=agentwolf27&icon=0&color=0)](https://visitcount.itsvg.in)
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/factor-ledger-public">Factor Ledger</a></h3><p>A Databricks lakehouse for greenhouse-gas emission factors: government spreadsheets in, cited and versioned factor tables out, with a checker that refuses to guess. In progress.</p><p><sub>Python · Databricks · Delta</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/esp-lab">esp-lab</a></h3><p>Frozen audio encoders on animal vocalisations. Shows how identity and recording-site leakage inflate accuracy across cats, pigs and bats. Laptop-only, $0 compute.</p><p><sub>Python · PyTorch · research</sub></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/job-hunt-engine">Job Hunt Engine</a></h3><p>A zero-cost daily job-search pipeline: scan, code knock-out rules, vetted-bullet resumes, a private tracker, and apply help that stops before Submit.</p><p><sub>JavaScript · Node · pipelines</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/learnguard-ai">LearnGuard AI</a></h3><p>Classroom AI governance: a governed assistant for students and visibility for teachers, integrated with Canvas through LTI 1.3.</p><p><sub>TypeScript · full-stack · LLMs</sub></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/Fake-News-Detector">Fake News Detector</a></h3><p>An NLP classifier that labels articles and posts as likely real or fake, served through a Flask API.</p><p><sub>Python · scikit-learn · Flask</sub></p></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/agentwolf27/vishprompt">VishPrompt</a></h3><p>A macOS dictation pipeline: speech to structured prompts, routed to coding agents.</p><p><sub>Swift · macOS · AI tooling</sub></p></td>
+</tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>Every project, with write-ups and walkthroughs: <a href="https://vishrutmalhotra.com">vishrutmalhotra.com</a></p>
+
+<h2>Toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
+</picture>
+</p>
+
+<h2>Activity</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=agentwolf27&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68435544%3Fu%3D3ff601c3300995f3aef58d2364366e567ffe2aac%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<p align="center">Open to AI/ML, data engineering and full-stack roles. <a href="https://vishrutmalhotra.com">vishrutmalhotra.com</a> · <a href="https://linkedin.com/in/vishrutmalhotra">LinkedIn</a> · <a href="mailto:vishrutmalhotra4@gmail.com">Email</a></p>
